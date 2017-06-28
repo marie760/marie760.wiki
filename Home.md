@@ -1,12 +1,11 @@
 Welcome to the marie760 wiki!
+   <html>
+   <head>
+      <title>Attributes</title>
+   </head>
    <body>
-      <h1>A Tale of Two Cities</h1>
-      <p>
-         It was the best of times, it was the worst of times, . . . .
-      </p>
-      . . .
-      <p>
-         . . . it is a far, far better rest
-         that I go to than I have ever known.
+      <p align="center">This is a text <br />
+         <hr width="10%" align="right" /> This is also a text.
       </p>
    </body>
+</html>
